@@ -1,0 +1,224 @@
+{
+	"credit": "Made by Clu6ter for texture pack: CStrifiky",
+	"parent": "crossbow",
+	"ambientocclusion": false,
+	"texture_size": [2000, 2000],
+	"textures": {
+		"0": "item/crossbow/item",
+		"1": "item/crossbow/right_hand",
+		"2": "item/crossbow/left_hand",
+		"3": "item/crossbow/weapon_edge_1",
+		"4": "item/crossbow/weapon_edge_2",
+		"particle": "item/crossbow/item"
+	},
+	"elements": [
+		{
+			"name": "Right_hand",
+			"from": [-3.06666, -3.79624, 23.68077],
+			"to": [6.3451, 0.90965, 23.68077],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [1.63922, -5.7433, 18.68077]},
+			"faces": {
+				"north": {"uv": [16, 16, 0, 8], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"name": "Left_hand",
+			"from": [1.07855, -4.42618, 12.17183],
+			"to": [8.48597, 1.12932, 12.17183],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [4.78226, 1.35157, 14.87183]},
+			"faces": {
+				"south": {"uv": [16, 4, 0, 16], "rotation": 180, "texture": "#2"}
+			}
+		},
+		{
+			"name": "item",
+			"from": [-3.3, -16, -16],
+			"to": [8.2, 32, 32],
+			"faces": {
+				"east": {"uv": [16, 0, 0.896, 16], "texture": "#0"},
+				"west": {"uv": [0.896, 0, 16, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [-3.1, -8.74025, 15.46962],
+			"to": [8, 0.82174, 21.40508],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [8.05, 0.08673, 17.46962]},
+			"faces": {
+				"east": {"uv": [0, 0, 0.04748, 0.0765], "texture": "#3"},
+				"south": {"uv": [0, 0, 0.3824, 0.0765], "texture": "#3"},
+				"west": {"uv": [0, 0, 0.04748, 0.0765], "texture": "#3"}
+			}
+		},
+		{
+			"from": [-3.1, -2.05781, 9.6956],
+			"to": [8, 5.72039, 15.91883],
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [8.05, 2.24341, 11.91883]},
+			"faces": {
+				"north": {"uv": [0, 0, 0.3824, 0.06912], "texture": "#3"},
+				"east": {"uv": [0, 0, 0.04905, 0.06912], "texture": "#3"},
+				"west": {"uv": [0, 0, 0.04905, 0.06912], "texture": "#3"}
+			}
+		},
+		{
+			"from": [-3.1, 25.28189, -15.48242],
+			"to": [8, 28.78189, -12.72846],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8, 26.98189, -11.40544]},
+			"faces": {
+				"north": {"uv": [0, 0, 0.3824, 0.0288], "rotation": 180, "texture": "#3"},
+				"east": {"uv": [0, 0, 0.0288, 0.02203], "rotation": 90, "texture": "#3"},
+				"west": {"uv": [0, 0, 0.0288, 0.02203], "rotation": 270, "texture": "#3"},
+				"up": {"uv": [0, 0, 0.3824, 0.02203], "texture": "#3"},
+				"down": {"uv": [0, 0, 0.3824, 0.02203], "rotation": 180, "texture": "#3"}
+			}
+		},
+		{
+			"from": [-3.2, 1.94341, 4.71468],
+			"to": [8.1, 8.56058, 18.19581],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8.05, 2.24341, 11.91883]},
+			"faces": {
+				"east": {"uv": [0, 0, 0.05294, 0.10785], "rotation": 90, "texture": "#4"},
+				"west": {"uv": [0, 0, 0.05294, 0.10785], "rotation": 270, "texture": "#4"},
+				"up": {"uv": [0, 0, 0.3824, 0.10785], "texture": "#4"}
+			}
+		},
+		{
+			"from": [-3.1, 17.51397, -16],
+			"to": [8, 21.01397, 8.75396],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8.05, 19.21397, -3.63752]},
+			"faces": {
+				"east": {"uv": [0, 0, 0.0288, 0.19803], "rotation": 90, "texture": "#3"},
+				"west": {"uv": [0, 0, 0.0288, 0.19803], "rotation": 270, "texture": "#3"},
+				"up": {"uv": [0, 0, 0.3824, 0.19803], "texture": "#3"},
+				"down": {"uv": [0, 0, 0.3824, 0.19803], "rotation": 180, "texture": "#3"}
+			}
+		},
+		{
+			"from": [-3.1, 8.60443, 4.83769],
+			"to": [8, 11.80443, 11.29164],
+			"rotation": {"angle": 0, "axis": "x", "origin": [8.05, 10.30443, 9.51467]},
+			"faces": {
+				"east": {"uv": [0, 0, 0.0256, 0.05163], "rotation": 90, "texture": "#3"},
+				"west": {"uv": [0, 0, 0.0256, 0.05163], "rotation": 270, "texture": "#3"},
+				"up": {"uv": [0, 0, 0.3824, 0.05163], "texture": "#3"}
+			}
+		},
+		{
+			"from": [-3.2, 17.44898, 8.2],
+			"to": [8.1, 20.64898, 15.75396],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8.05, 19.24898, -3.67253]},
+			"faces": {
+				"east": {"uv": [0, 0, 0.0256, 0.06043], "rotation": 90, "texture": "#4"},
+				"west": {"uv": [0, 0, 0.0256, 0.06043], "rotation": 270, "texture": "#4"},
+				"down": {"uv": [0, 0, 0.3824, 0.06043], "rotation": 180, "texture": "#4"}
+			}
+		},
+		{
+			"from": [-3.2, -14.68347, 24.32833],
+			"to": [8.1, -7.78347, 27.32833],
+			"rotation": {"angle": 45, "axis": "x", "origin": [2.45, -9.88347, 25.60135]},
+			"faces": {
+				"east": {"uv": [0, 0, 0.0336, 0.05163], "rotation": 90, "texture": "#3"},
+				"south": {"uv": [0, 0, 0.3824, 0.0336], "texture": "#3"},
+				"west": {"uv": [0, 0, 0.0336, 0.05163], "rotation": 270, "texture": "#3"},
+				"up": {"uv": [0, 0, 0.3824, 0.05163], "texture": "#3"},
+				"down": {"uv": [0, 0, 0, 0], "texture": "#3"}
+			}
+		},
+		{
+			"from": [-3.2, 1.24341, 25.44185],
+			"to": [8.1, 5.44341, 28.89581],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8.05, 2.24341, 11.91883]},
+			"faces": {
+				"east": {"uv": [0, 0, 0.0336, 0.05163], "rotation": 90, "texture": "#4"},
+				"west": {"uv": [0, 0, 0.0336, 0.05163], "rotation": 270, "texture": "#4"},
+				"up": {"uv": [0, 0, 0.3824, 0.05163], "texture": "#4"}
+			}
+		},
+		{
+			"from": [-3.2, -1.45659, 15.04185],
+			"to": [8.1, 2.44341, 28.89581],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8.05, 2.24341, 11.91883]},
+			"faces": {
+				"east": {"uv": [0, 0, 0.0304, 0.13083], "rotation": 90, "texture": "#4"},
+				"west": {"uv": [0, 0, 0.0304, 0.13083], "rotation": 270, "texture": "#4"},
+				"down": {"uv": [0, 0, 0.3824, 0.13083], "rotation": 180, "texture": "#4"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"overrides": [
+		{"predicate": {"charged": 1}, "model": "item/crossbow_arrow"},
+		{"predicate": {"charged": 1, "firework": 1}, "model": "item/crossbow_firework"}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-35, 0, 0],
+			"translation": [0.75, 1.5, -2.25],
+			"scale": [0.15, 0.45, 0.45]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-35, 0, 0],
+			"translation": [-0.75, 1.5, -2.25],
+			"scale": [0.15, 0.45, 0.45]
+		},
+		"firstperson_righthand": {
+			"rotation": [-22.5, 180, 0],
+			"translation": [-27.5, 48, 34],
+			"scale": [4, 4, 4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-22.5, 0, 180],
+			"translation": [10, -42, -5.5],
+			"scale": [4, 4, 4]
+		},
+		"ground": {
+			"rotation": [0, -90, 0],
+			"translation": [0, 6.25, 0.75],
+			"scale": [0.15, 0.3, 0.3]
+		},
+		"gui": {
+			"rotation": [0, 90, 0],
+			"translation": [0.5, -0.25, 0],
+			"scale": [0.34, 0.34, 0.34]
+		},
+		"head": {
+			"rotation": [-90, -45, -90],
+			"translation": [-0.25, 11.75, 1],
+			"scale": [0.2, 0.44, 0.44]
+		},
+		"fixed": {
+			"rotation": [0, -90, 0],
+			"translation": [0, -0.5, 1.5],
+			"scale": [0.2, 0.4, 0.4]
+		}
+	},
+	"groups": [
+		0,
+		1,
+		2,
+		{
+			"name": "item_mesh",
+			"origin": [0, 0, 0],
+			"color": 0,
+			"children": [3, 4, 5, 6, 7, 8, 9]
+		},
+		10,
+		11,
+		12
+	],
+	"overrides": [
+        {
+            "predicate": {
+                "charged": 1
+            },
+            "model": "item/crossbow_arrow"
+        },
+        {
+            "predicate": {
+                "charged": 1,
+                "firework": 1
+            },
+            "model": "item/crossbow_arrow"
+        }
+		]
+}
